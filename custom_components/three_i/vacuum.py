@@ -30,7 +30,6 @@ from .const import (
     PRODUCT_ID,
     SIGNAL_MAP_REFRESH,
     STATUS_PROPERTIES,
-    STATUS_TEXT,
     TENANT_ID,
 )
 from . import device_id_for

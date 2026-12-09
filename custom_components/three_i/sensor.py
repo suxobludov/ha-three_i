@@ -29,7 +29,6 @@ from .const import (
     CONSUMABLE_MAX_HOURS,
     DEFAULT_NAME,
     DOMAIN,
-    STATUS_TEXT,
 )
 from . import device_id_for
 from .station import station_status_text
